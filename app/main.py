@@ -83,3 +83,5 @@ def admin(request: Request):
 def demo(request: Request):
     return templates.TemplateResponse("demo.html", {"request": request})
 
+
+

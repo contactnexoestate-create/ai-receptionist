@@ -79,3 +79,7 @@ def admin(request: Request):
     cursor.execute("SELECT * FROM leads ORDER BY id DESC")
     rows = cursor.fetchall()
     return templates.TemplateResponse("admin.html", {"request": request, "rows": rows})
+    @app.get("/demo", response_class=HTMLResponse)
+def demo(request: Request):
+    return templates.TemplateResponse("demo.html", {"request": request})
+
